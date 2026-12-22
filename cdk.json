@@ -1,0 +1,9 @@
+{
+  "app": "python3 infra/app.py",
+  "context": {
+    "regions": "ca-central-1,us-east-1",
+    "@aws-cdk/aws-iam:minimizePolicies": true,
+    "@aws-cdk/core:checkSecretUsage": true,
+    "@aws-cdk/core:target-partitions": ["aws"]
+  }
+}

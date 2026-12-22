@@ -1,0 +1,24 @@
+[project]
+name = "aws-rightsizer"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = ["boto3>=1.40"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "infra"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+strict = true
+mypy_path = "src"
+packages = ["rightsizer"]
+
+[[tool.mypy.overrides]]
+module = ["boto3.*", "botocore.*"]
+ignore_missing_imports = true
